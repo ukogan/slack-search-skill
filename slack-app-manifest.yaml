@@ -1,0 +1,15 @@
+_metadata:
+  major_version: 2
+  minor_version: 1
+display_information:
+  name: Message History Extractor
+  description: Search and export Slack message history with flexible filters
+  background_color: "#2c2d30"
+oauth_config:
+  scopes:
+    user:
+      - search:read
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
